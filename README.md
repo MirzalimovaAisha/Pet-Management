@@ -33,7 +33,8 @@ C언어를 활용하여 제작한 반려동물 관리 프로그램입니다.
 
 ## 📷 실행 화면
 
-프로그램 실행 화면을 여기에 추가할 예정입니다.
+<img width="446" height="413" alt="image" src="https://github.com/user-attachments/assets/890b3404-cbd9-4248-843b-f5693b2ec1a7" />
+
 
 ## 🔧 향후 개선 사항
 
